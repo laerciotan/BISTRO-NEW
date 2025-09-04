@@ -1,0 +1,57 @@
+<svg width="300" height="400" viewBox="0 0 300 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="300" height="400" fill="#f0f0f0"/>
+  
+  <!-- Kitchen background -->
+  <rect x="0" y="150" width="300" height="250" fill="#E2E8F0"/>
+  
+  <!-- Kitchen equipment -->
+  <rect x="20" y="200" width="80" height="60" fill="#718096" rx="5"/>
+  <rect x="120" y="200" width="80" height="60" fill="#718096" rx="5"/>
+  <rect x="220" y="200" width="60" height="60" fill="#718096" rx="5"/>
+  
+  <!-- Large cooking pots -->
+  <ellipse cx="60" cy="280" rx="35" ry="20" fill="#A0AEC0"/>
+  <ellipse cx="160" cy="280" rx="35" ry="20" fill="#A0AEC0"/>
+  <ellipse cx="250" cy="280" rx="30" ry="18" fill="#A0AEC0"/>
+  
+  <!-- Pot handles -->
+  <rect x="25" y="275" width="8" height="10" fill="#4A5568" rx="4"/>
+  <rect x="87" y="275" width="8" height="10" fill="#4A5568" rx="4"/>
+  <rect x="125" y="275" width="8" height="10" fill="#4A5568" rx="4"/>
+  <rect x="187" y="275" width="8" height="10" fill="#4A5568" rx="4"/>
+  
+  <!-- Chefs with hats -->
+  <!-- Chef 1 -->
+  <circle cx="60" cy="160" r="15" fill="#F7FAFC"/>
+  <rect x="55" y="145" width="10" height="15" fill="white" rx="5"/>
+  <rect x="50" y="175" width="20" height="40" rx="10" fill="#2D3748"/>
+  
+  <!-- Chef 2 -->
+  <circle cx="120" cy="155" r="15" fill="#F7FAFC"/>
+  <rect x="115" y="140" width="10" height="15" fill="white" rx="5"/>
+  <rect x="110" y="170" width="20" height="40" rx="10" fill="#2D3748"/>
+  
+  <!-- Chef 3 -->
+  <circle cx="180" cy="160" r="15" fill="#F7FAFC"/>
+  <rect x="175" y="145" width="10" height="15" fill="white" rx="5"/>
+  <rect x="170" y="175" width="20" height="40" rx="10" fill="#2D3748"/>
+  
+  <!-- Chef 4 -->
+  <circle cx="240" cy="155" r="15" fill="#F7FAFC"/>
+  <rect x="235" y="140" width="10" height="15" fill="white" rx="5"/>
+  <rect x="230" y="170" width="20" height="40" rx="10" fill="#2D3748"/>
+  
+  <!-- Steam effects -->
+  <path d="M60 260 Q65 250 60 240 Q55 250 60 260" stroke="#CBD5E0" stroke-width="2" fill="none"/>
+  <path d="M160 260 Q165 250 160 240 Q155 250 160 260" stroke="#CBD5E0" stroke-width="2" fill="none"/>
+  <path d="M250 260 Q255 250 250 240 Q245 250 250 260" stroke="#CBD5E0" stroke-width="2" fill="none"/>
+  
+  <!-- Wooden spoon -->
+  <rect x="200" y="270" width="30" height="4" fill="#D69E2E" rx="2"/>
+  <circle cx="235" cy="272" r="6" fill="#D69E2E"/>
+  
+  <!-- Title -->
+  <text x="150" y="50" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#2D3748" text-anchor="middle">Chefs e Cozinheiros</text>
+  <text x="150" y="70" font-family="Arial, sans-serif" font-size="12" fill="#4A5568" text-anchor="middle">Mestres da Culinária</text>
+</svg>
